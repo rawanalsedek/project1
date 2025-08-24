@@ -1,0 +1,79 @@
+
+* {
+  background-color: black;
+}
+h1 {
+  color: white;
+  text-align: center;
+}
+h1::before {
+  content: '';
+  animation-name: typing;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+}
+@keyframes typing {
+  0%   {content: 'wow!!';}
+  20%  {content: 'wow!!! no';}
+  40%  {content: 'wow!!! now i';}
+  60%  {content: 'wow!!! now i can ';}
+  80%  {content:'wow!!! now i can see';}
+  100% {content: 'wow!!! now i can see you ';}
+}
+
+.big{
+    background-color:whitesmoke;
+    width: 300px;
+    height: 500px;
+    border-radius:80px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.child{
+     background-color:black;
+    width: 150px;
+    height: 150px;
+    border-radius:130px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation-name: move;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+.small{
+     background-color:whitesmoke;
+    width: 300px;
+    height: 500px;
+    border-radius:80px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.r{
+     background-color: black;
+    width: 150px;
+    height: 150px;
+    border-radius:130px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation-name: move;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+.all{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+@keyframes move{
+    0%{transform: translate(25px);}
+    25%{transform: translate(55px);}
+    50%{transform: translate(70px);}
+    75%{transform: translate(-25px);}
+    100%{transform: translate(-55px);}
+}
